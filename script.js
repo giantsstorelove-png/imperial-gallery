@@ -49,6 +49,11 @@ const CHAPTERS = [
     slug: "11-aiko-birthday", no: "11", en: "Birthday",
     title: "愛子内親王殿下のお誕生日<br>【上皇上皇后両陛下へのご挨拶】",
     text: "お誕生日の日、満面の笑みで。<br>上皇上皇后両陛下へのご挨拶に向かわれる愛子さま。陽だまりのような明るいお召し物と、こぼれるような笑顔に、世代を越えて受け継がれていくご家族の温もりが感じられます。"
+  },
+  {
+    slug: "12-musashino", no: "12", en: "Musashino",
+    title: "シンガポールご報告のため、武蔵野陵ご参拝<br>【皇居に戻られるシーン・半蔵門】",
+    text: "旅を終え、感謝の祈りを。<br>シンガポールご訪問を終えられ、ご報告のため武蔵野陵を参拝された愛子さま。半蔵門から皇居へ戻られる車窓には、大切なお務めを果たされた安堵と、変わらぬ穏やかな笑顔がありました。"
   }
 ];
 
@@ -73,7 +78,7 @@ CHAPTERS.forEach(ch => {
         <p class="chapter-no">${ch.no}<small>${ch.en}</small></p>
         <h2 class="chapter-title">${ch.title}</h2>
       </div>
-      <p class="chapter-text">${ch.text}<span class="chapter-count">${photos.length} PHOTOS</span></p>
+      <p class="chapter-text">${ch.text}<span class="chapter-count">${photos.length} ${photos.length === 1 ? "PHOTO" : "PHOTOS"}</span></p>
     </div>`;
 
   const grid = document.createElement("div");
